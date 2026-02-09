@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Valentine's Day ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+      color: white;
+      text-align: center;
+    }
+    .heart {
+      font-size: 40px;
+      cursor: pointer;
+    }
+    .text {
+      margin-top: 20px;
+      white-space: pre-line;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="heart" onclick="showText()">❤️</div>
+    <div class="text" id="msg">
+Happy Valentine's Day
+สุขสันต์วาเลนไทน์นะเธอ เป็นวาเลนไทน์แรกของเรา
+เค้าขอให้เธออยู่เป็นของขวัญวันวาเลนไทน์ให้เค้าแบบนี้ไปทุกๆปีเลยนะ
+อยากให้เธอรู้ว่าเธอยังมีเค้าอยู่เสมอ
+ในวันที่เธอร้องไห้ที่สุดหรือเธอยิ้มกว้างที่สุดในชีวิต
+เค้าจะอยู่ตรงนี้กับเธอเสมอนะ
+เค้ารักเธอมาก
+    </div>
+  </div>
+
+  <script>
+    function showText() {
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+</body>
+</html>
